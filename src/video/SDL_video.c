@@ -79,6 +79,9 @@ static VideoBootStrap *bootstrap[] = {
 #ifdef SDL_VIDEO_DRIVER_COCOA
     &COCOA_bootstrap,
 #endif
+#ifdef SDL_VIDEO_DRIVER_ARCAN
+    &Arcan_bootstrap,
+#endif
 #ifdef SDL_VIDEO_DRIVER_X11
     &X11_bootstrap,
 #endif
@@ -151,9 +154,9 @@ static VideoBootStrap *bootstrap[] = {
 #endif
 #ifdef SDL_VIDEO_DRIVER_DUMMY
     &DUMMY_bootstrap,
+#endif
 #ifdef SDL_INPUT_LINUXEV
     &DUMMY_evdev_bootstrap,
-#endif
 #endif
     NULL
 };
